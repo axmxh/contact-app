@@ -8,7 +8,7 @@
    ```bash
    npm install
    ```
-3. Start the MongoDB service (e.g. run `mongod`).
+3. Start the MongoDB service (e.g. run `mongod`), or set `MONGO_URI` to your database.
 4. Launch the Node.js server from the project directory:
 
    ```bash
